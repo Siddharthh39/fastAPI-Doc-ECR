@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FastAPI Normal Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="background-grid" aria-hidden="true"></div>
+    <main class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">FastAPI + Docker + Fargate Starter</p>
+        <h1>Normal project scaffold with a clean API and frontend.</h1>
+        <p class="subtitle">
+          Use this as your base to build features, ship to ECR, and deploy on ECS Fargate.
+        </p>
+      </header>
+
+      <section class="panel status-panel">
+        <h2>Service status</h2>
+        <div class="status-row">
+          <span class="dot" id="health-dot"></span>
+          <p id="health-text">Checking backend health...</p>
+        </div>
+      </section>
+
+      <section class="panel cards">
+        <article class="card">
+          <h3>API Message</h3>
+          <p id="message-text">Loading message...</p>
+          <button id="reload-message">Reload message</button>
+        </article>
+
+        <article class="card">
+          <h3>Echo Test</h3>
+          <form id="echo-form">
+            <label for="echo-input">Type any text</label>
+            <input id="echo-input" name="text" type="text" maxlength="200" required />
+            <button type="submit">Send to API</button>
+          </form>
+          <p class="echo-output" id="echo-output">No echo response yet.</p>
+        </article>
+      </section>
+    </main>
+
+    <script src="/static/app.js" type="module"></script>
+  </body>
+</html>

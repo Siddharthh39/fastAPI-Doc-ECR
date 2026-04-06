@@ -1,0 +1,10 @@
+services:
+  fastapi-app:
+    build: .
+    container_name: fastapi-normal-project
+    ports:
+      - "8000:8000"
+    environment:
+      APP_NAME: FastAPI Normal Project
+      APP_ENV: development
+    restart: unless-stopped
